@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "146773568241",
+    "firebase_url": "https://assignment-on-exam-week-5-default-rtdb.firebaseio.com",
+    "project_id": "assignment-on-exam-week-5",
+    "storage_bucket": "assignment-on-exam-week-5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146773568241:android:af44faf08d120f33f15750",
+        "android_client_info": {
+          "package_name": "com.example.assignment_on_exam_week_5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRWzDdn-psPGPSE8h3mqU63GPfygUEbRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
